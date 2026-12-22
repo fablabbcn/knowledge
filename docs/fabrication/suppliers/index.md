@@ -37,7 +37,6 @@
 | Milbby | https://milbby.com | DIY and Tools | Craft supplies, art materials |
 | Obramat | https://obramat.es | DIY and Tools | Pipes and pipe fittings, building materials |
 | Adafruit | https://adafruit.com | Electronics | Breakout boards, sensors, dev boards |
-| BCN Dynamics | http://bcndynamics.com/es/ | Electronics | Electronics |
 | Bulgin | https://bulgin.com | Electronics | Sealed connectors (manufacturer) |
 | Cetronic | https://cetronic.es | Electronics | LiPo batteries, instruments |
 | Ciencia y Robótica | https://cienciayrobotica.es | Electronics | Bare Conductive boards |
