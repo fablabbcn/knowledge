@@ -20,7 +20,6 @@
 | Thingibox | https://store.thingibox.com | 3D Printing | NEMA 17 motors, drivers, cables, printer parts |
 | Tresdenou | http://tresdenou.com/es/ | 3D Printing | Filament and resins |
 | A T Proteccion S.L. | https://www.atproteccion.com/ | DIY and Tools | Personal protective equipment |
-| ABC-Poblenou |  | DIY and Tools | Raytech Magic Power Joint (MPOWERJOINT-L10) |
 | Alaball Suministros Industriales Sl | https://www.alaball.com | DIY and Tools | Hardware store |
 | Bauhaus | https://bauhaus.es | DIY and Tools | Tools, building materials, home improvement |
 | Bricor | http://www.bricor.es/ | DIY and Tools | Hardware store |
