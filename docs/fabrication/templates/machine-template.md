@@ -5,7 +5,7 @@ tags:
     - fabrication
 ---
 
-![](assets/images/machine-image.jpg)
+<!-- ![](assets/images/machine-image.jpg) -->
 
 ## Technical specifications
 
